@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AssaultCubeAimbot/AssaultCubeAimbot.vcxproj" Id="ed040dec-2e5d-4e2a-a1d0-564d0b13e825" />
+</Solution>
